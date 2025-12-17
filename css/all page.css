@@ -1,0 +1,39 @@
+.img-darmo {
+  width: 100%;
+  height: 396px;
+  background-image: url('../img/Sl4r7lp91W7qdWakPkiY8qkjfgY9aTqDYV3dvLkw.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlays {
+  width: 100%;
+  height: 396PX;
+  background: rgba(0, 0, 0, 0.7); 
+  display: flex;
+  align-items: center; 
+  justify-content: flex-start;
+}
+
+.about-Live {
+  color: white;
+  max-width: 600px;
+  margin-left: 16%;
+}
+
+.about-Live small {
+  color: #ccc;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.about-Live h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.about-Live p {
+  font-size: 16px;
+  line-height: 1.6;
+}

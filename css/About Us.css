@@ -1,0 +1,69 @@
+.section {
+      width: 68%;
+      margin: auto;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #000;
+      position: relative;
+    }
+
+    .section h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #ffcc31;
+      margin-top: 10px;
+    }
+
+    .about-text {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    .values {
+      display: block;
+    }
+
+    .value-box {
+      flex: 1 1 250px;
+      margin: 20px;
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .value-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .value-box h3 {
+      color: #ffcc31;
+      margin-bottom: 10px;
+    }
+
+    .stats {
+      display:block;
+      text-align: center;
+      margin: 0px 0px 60px 0px;
+    }
+
+    .stat {
+      background: #fff;
+      margin: 20px;
+      padding: 30px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .stat h3 {
+      font-size: 2rem;
+      color: #000;
+      margin-bottom: 10px;
+    }

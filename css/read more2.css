@@ -1,0 +1,225 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: url(../img/house-7310177_1280.jpg) center/cover no-repeat;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgb(61 65 76 / 70%);
+  z-index: 0;
+}
+
+.hero .content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  padding: 0 20px;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 35px;
+}
+
+.hero-ctas {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* BUTTONS */
+.btn {
+  background-color: #ffcc31;
+  color: #000000;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #e6b500;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 2px solid #ffcc31;
+  background: transparent;
+  color: #ffcc31;
+}
+
+.btn-outline:hover {
+  background-color: #ffcc31;
+  color: #000000;
+}
+
+/* ===========================
+   VALUES / FEATURES
+=========================== */
+.details {
+  text-align: center;
+  padding: 80px 20px;
+  background: #fff;
+}
+
+.details h3 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.details .lead {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #333;
+}
+
+.values {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.value-box {
+  background-color: #fff;
+  width: 300px;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-box h4 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #000000;
+}
+
+.value-box p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.value-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===========================
+   CTA SECTION
+=========================== */
+.cta {
+  background: linear-gradient(to right, #000000, #243fa1);
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.cta-inner {
+  max-width: 700px;
+  margin: auto;
+}
+
+.cta h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.cta p {
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.cta .btn {
+  margin: 0 10px;
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+.fade-in,
+.slide-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s ease;
+}
+
+.fade-in.show,
+.slide-up.show {
+  opacity: 1;
+  transform: translateY(0);
+  margin-top: 50px;
+  margin-bottom:50px;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+@media (max-width: 768px) {
+  .hero {
+    height: 70vh;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .values {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .value-box {
+    width: 90%;
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+  }
+
+  .btn,
+  .btn-outline {
+    width: 80%;
+    text-align: center;
+  }
+}
